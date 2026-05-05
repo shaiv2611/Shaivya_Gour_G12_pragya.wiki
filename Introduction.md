@@ -1,4 +1,3 @@
-Welcome to the Shaivya_Gour_G12_pragya wiki!
 # Shaivya Gour
 
 A motivated and creative individual with a strong interest in coding and building innovative digital solutions, seeking an internship opportunity to apply programming skills, learn real-world development practices, and contribute to meaningful projects. Eager to grow through hands-on experience while developing efficient, user-focused applications and games.
