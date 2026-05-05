@@ -1,27 +1,43 @@
-# 15-Day Research Plan: *Reaching for the Moon*
+# 15-Day Research Plan (Three-Pass Method)  
+### *Reaching for the Moon* by Katherine Johnson
 
-| Day | Task Focus | What to Do | Output |
-|-----|-----------|------------|--------|
-| 1 | Setup | Create notebook/Excel sheet, define sections for notes | Research framework ready |
-| 2 | Reading | Read initial chapters (early life) | Basic notes |
-| 3 | Reading | Continue reading (education phase) | Notes updated |
-| 4 | Structure Analysis | Break book into sections/phases | Structured outline |
-| 5 | Reading | Read NASA entry phase | Notes updated |
-| 6 | Technical Focus | Identify technical contributions | List of technical points |
-| 7 | Social Focus | Identify social challenges | List of social challenges |
-| 8 | Reading | Complete remaining chapters | Full book notes |
-| 9 | Key Highlights | Extract major events & achievements | Highlight list |
-| 10 | AI Criteria | Use AI tools to define research criteria | Criteria list |
-| 11 | Advanced Analysis | Revisit notes using criteria | Refined notes |
-| 12 | Categorization | Organize into social, technical, personal | Structured data |
-| 13 | Documentation | Prepare final summary draft | Draft report |
-| 14 | Reflection | Write personal learnings | Reflection section |
-| 15 | Final Review | Edit, finalize, and organize all work | Final submission ready |
+---
+
+| Day | Pass | Task Focus | What to Do | Output |
+|-----|------|-----------|------------|--------|
+| 1 | Pass 1 (Overview) | Setup | Create notebook/Excel, define sections | Research framework ready |
+| 2 | Pass 1 | Skim Reading | Skim first half of the book | Initial understanding |
+| 3 | Pass 1 | Skim Reading | Skim second half of the book | Full overview |
+| 4 | Pass 1 | Structure Mapping | Identify life phases and structure | Structured outline |
+| 5 | Pass 1 | Initial Insights | Note main themes and first impressions | Initial observations |
+
+| 6 | Pass 2 (Narrative Dive) | Reading | Read early life & education in detail | Background notes |
+| 7 | Pass 2 | Reading | Study challenges as a Black woman in STEM | Social notes |
+| 8 | Pass 2 | Reading | Focus on NASA work and environment | Work-related notes |
+| 9 | Pass 2 | Technical Focus | Document technical contributions and missions | Technical notes |
+| 10 | Pass 2 | Themes & Highlights | Identify turning points and achievements | Highlight list |
+
+| 11 | Pass 3 (Critical Review) | Re-reading | Revisit key sections critically | Observations |
+| 12 | Pass 3 | Analysis | Identify bias, tone, and portrayal | Critical notes |
+| 13 | Pass 3 | Evaluation | Compare claims and narrative perspective | Analytical insights |
+
+| 14 | Final | Synthesis Report | Compile structure, insights, and analysis | Draft report |
+| 15 | Final | Reflection & Tools | Reflect on method + list AI/tools used | Final submission |
+
+---
+
+## Final Deliverables
+- Structured outline of the book  
+- Notes on social and technical challenges  
+- Key highlights and achievements  
+- Critical analysis of the narrative  
+- Reflection on the three-pass method  
+- List of tools and references used  
 
 ---
 
 ## Final Outcome
-- Complete structured research  
-- Clear understanding of social and technical aspects  
-- Organized documentation and reflection  
-- Able to incorporate these understandings in technical aspects
+- Strong analytical reading skills  
+- Ability to connect social and technical perspectives  
+- Improved critical thinking and documentation  
+- Clear, structured research output  
