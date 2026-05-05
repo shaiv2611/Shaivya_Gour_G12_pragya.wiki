@@ -24,3 +24,4 @@
 - Complete structured research  
 - Clear understanding of social and technical aspects  
 - Organized documentation and reflection  
+- Able to incorporate these understandings in technical aspects
