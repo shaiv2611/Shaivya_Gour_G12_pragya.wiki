@@ -1,7 +1,5 @@
 Welcome to the Shaivya_Gour_G12_pragya wiki!
 
-# Introduction
-
 This project is a structured research study based on *Reaching for the Moon* by 
 Katherine Johnson. The research focuses on understanding Katherine Johnson’s life, achievements, and contributions to NASA, while also examining the social and technical challenges she faced as a Black woman in STEM.
 
